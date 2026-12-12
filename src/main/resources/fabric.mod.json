@@ -1,0 +1,27 @@
+{
+    "schemaVersion": 1,
+    "id": "ice",
+    "version": "${version}",
+    "name": "${name}",
+    "description": "Farming, mining and slayer features for Hypixel SkyBlock, based on SkyHanni.",
+    "license": "LGPL-2.1",
+    "environment": "client",
+    "mixins": [
+        "ice.mixins.json"
+    ],
+    "entrypoints": {
+        "client": [
+            {
+                "adapter": "kotlin",
+                "value": "dev.ice.Ice"
+            }
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.19.3",
+        "fabric-api": ">=0.166.0+26.3",
+        "fabric-language-kotlin": ">=1.14.2+kotlin.2.4.21",
+        "minecraft": "~26.3",
+        "java": ">=25"
+    }
+}

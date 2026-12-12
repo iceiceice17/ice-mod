@@ -1,0 +1,35 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "dev.ice.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "client": [
+        "MixinAbstractContainerScreen",
+        "MixinClientPacketListener",
+        "MixinCommandDispatcher",
+        "MixinConnection",
+        "MixinEntityRenderDispatcher",
+        "MixinEntityRenderState",
+        "MixinEntityRenderer",
+        "MixinGuiGraphicsExtractor",
+        "GuiGraphicsExtractorAccessor",
+        "ChatComponentAccessor",
+        "MixinBlockStateModelSet",
+        "MixinHud",
+        "MixinInventoryScreen",
+        "MixinItemStack",
+        "MixinKeyMapping",
+        "MixinLevel",
+        "MixinMinecraftUse",
+        "MixinMouseHandler",
+        "MixinSimpleContainer",
+        "MixinSoundEngine",
+        "WalkAnimationAccessor",
+        "DisplayAccessor",
+        "AbstractTextureAccessor",
+        "MixinAbstractClientPlayer"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
